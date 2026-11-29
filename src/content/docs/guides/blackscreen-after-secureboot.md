@@ -4,9 +4,9 @@ sidebar:
     hidden: false
 pagefind: true
 tableOfContents: true
-last_modified_date: 2026-11-24
+description: Enabling Secure Boot can sometimes leave the system with a black screen, including no motherboard logo or access to the BIOS setup screen.
 ---
-Enabling Secure Boot can sometimes leave the system with a black screen, including no motherboard logo or access to the BIOS setup screen.
+
 
 This does not necessarily mean that the motherboard has stopped detecting the GPU or that the GPU is faulty. The problem may be related to how the motherboard initializes graphics in UEFI mode.
 
