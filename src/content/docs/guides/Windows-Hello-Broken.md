@@ -1,6 +1,6 @@
 ---
 title: Windows Hello Broken
-description: Windows Hello login is not working and need to fix.
+description: Windows login is not working, and need to fix.
 sidebar:
     hidden: false
 has_children: false
