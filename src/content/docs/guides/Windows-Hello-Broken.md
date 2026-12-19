@@ -1,6 +1,6 @@
 ---
 title: Windows Hello Broken
-description: Windows login is not working, and need to fix.
+description: Windows Hello login is not working and need to fix.
 sidebar:
     hidden: false
 has_children: false
@@ -79,7 +79,7 @@ Here we will look for several different registry hives and keys to fix.
 
 > [!WARNING] Warning
 > 
-> Depending on the type of login you utilize, not all keys may be present! If some of these keys are missing, there is no need to worry. If all of they keys are missing, you will have to resort to [reinstalling windows](/installations/install-11).
+> Depending on the type of login you utilize, not all keys may be present! If some of these keys are missing, there is no need to worry. If all of the keys are missing, you will have to resort to [reinstalling windows](/installations/install-11).
 
 ##### Starting the services
 You will have to look for the following folders/hives, look for the "Start" key, double click it, and **set them to manual or auto startup (3/2)**. Here, I am using `Netlogon` (Start = 3) as an example, but the principle is the same for all of these:
