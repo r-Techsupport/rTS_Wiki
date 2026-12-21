@@ -34,7 +34,7 @@ Any other IP
 
 CGNAT is 'Carrier Grade NAT', it means that your router is given a private IP by your ISP then a larger block (such as your neighborhood) is assigned one public IP.
 
-To determine that you are not subject to CGNAT check your router admin panel to verify that the IP on the WAN interface is a public IP. It should match what online tools say your public IP is. 
+To determine that you are not subject to CGNAT check your router admin panel to verify that the IP on the WAN interface is a public IP. It should match what online tools say your public IP is. A free [CGNAT checker](https://nardeboon.io/tools/cgnat-checker) can make that comparison for you: type in the WAN IP from your router and it tells you whether you have a public IP, CGNAT or a double NAT.
 
 If your IP is private, or does not match what online tools state then you may be subject to CGNAT. Verify that you are not dealing with [multiple routing devices](#multiple-routing-devices), if you are not using multiple routing devices then you need to call your ISP to request a public IP to be assigned to your router (this may have a fee associated).
 
