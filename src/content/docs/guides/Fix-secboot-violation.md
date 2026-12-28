@@ -11,7 +11,7 @@ last_modified_date: 2026-12-28
 
 > [!IMPORTANT] Important
 >
-> The easiest way to fix this error is to simply [update the BIOS](../bios-update) and observe if the latest BIOS actually addresses this issue!
+> The easiest way to fix this error is to simply [update the BIOS](/guides/bios-update) and observe if the latest BIOS actually addresses this issue!
 >
 > <details>
 > <summary>What actually causes this error?</summary>
@@ -27,7 +27,7 @@ There are 2 manual methods to recover from this error.
 1. On a functional device running Windows, navigate to the folder: `C:\Windows\Boot\EFI` (copy-paste this into the top bar of file explorer). In here, locate the `SecureBootRecovery.efi` file and copy it.
 2. Format a USB flash drive of any size to "FAT32". There are two methods:
    - One way is to right click the USB drive in File explorer, select "Format", and ensure the File system is selected as "FAT32".
-   - Alternatively, you can follow [the diskpart guide to manually format it via CMD](../../factoids/diskpart-clean)
+   - Alternatively, you can follow [the diskpart guide to manually format it via CMD](/factoids/diskpart-clean)
 
    > [!CAUTION] Caution
    >
